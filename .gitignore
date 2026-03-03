@@ -1,0 +1,18 @@
+# Cache
+cache/
+
+# Output plots
+output/
+
+# Dataset
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+venv/
+.venv/
